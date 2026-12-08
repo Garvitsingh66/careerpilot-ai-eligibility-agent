@@ -1,0 +1,69 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /opt/pyvenv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.5', 'Platform': 'Linux-6.18.64-x86_64-with-glibc2.41', 'Packages': {'pytest': '9.0.2', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.13.0', 'ddtrace': '4.4.0', 'Faker': '40.1.2', 'asyncio': '1.3.0', 'cov': '7.0.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}, 'PLATFORM': 'linux/amd64', 'CI': 'true'}
+rootdir: /mnt/data/careerpilot-agent
+plugins: anyio-4.13.0, ddtrace-4.4.0, Faker-40.1.2, asyncio-1.3.0, cov-7.0.0, json-report-1.5.0, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+[1mcollecting ... [0mcollected 48 items
+
+tests/test_agent.py::test_01_all_mandatory_requirements_met_is_eligible [32mPASSED[0m[32m [  2%][0m
+tests/test_agent.py::test_02_skill_aliases_and_case_are_normalised [32mPASSED[0m[32m [  4%][0m
+tests/test_agent.py::test_03_remote_job_ignores_location_mismatch [32mPASSED[0m[32m [  6%][0m
+tests/test_agent.py::test_04_relocation_willingness_satisfies_location [32mPASSED[0m[32m [  8%][0m
+tests/test_agent.py::test_05_education_alias_btech_meets_bachelor [32mPASSED[0m[32m [ 10%][0m
+tests/test_agent.py::test_06_strong_skill_match_but_insufficient_experience [32mPASSED[0m[32m [ 12%][0m
+tests/test_agent.py::test_07_missing_mandatory_skill [32mPASSED[0m[32m              [ 14%][0m
+tests/test_agent.py::test_08_insufficient_education [32mPASSED[0m[32m               [ 16%][0m
+tests/test_agent.py::test_09_wrong_work_authorization_country [32mPASSED[0m[32m     [ 18%][0m
+tests/test_agent.py::test_10_sponsorship_needed_but_job_offers_none [32mPASSED[0m[32m [ 20%][0m
+tests/test_agent.py::test_11_location_mismatch_and_unwilling_to_relocate [32mPASSED[0m[32m [ 22%][0m
+tests/test_agent.py::test_12_high_match_score_cannot_override_notice_period_restriction [32mPASSED[0m[32m [ 25%][0m
+tests/test_agent.py::test_13_experience_exactly_at_minimum_passes [32mPASSED[0m[32m [ 27%][0m
+tests/test_agent.py::test_14_experience_just_below_minimum_fails [32mPASSED[0m[32m  [ 29%][0m
+tests/test_agent.py::test_15_notice_period_exactly_at_limit_passes_and_one_over_fails [32mPASSED[0m[32m [ 31%][0m
+tests/test_agent.py::test_16_job_with_no_requirements_is_eligible [32mPASSED[0m[32m [ 33%][0m
+tests/test_agent.py::test_17_missing_work_authorization_needs_review [32mPASSED[0m[32m [ 35%][0m
+tests/test_agent.py::test_18_empty_work_authorization_list_is_explicit_no [32mPASSED[0m[32m [ 37%][0m
+tests/test_agent.py::test_19_missing_education_needs_review [32mPASSED[0m[32m       [ 39%][0m
+tests/test_agent.py::test_20_missing_notice_period_needs_review [32mPASSED[0m[32m   [ 41%][0m
+tests/test_agent.py::test_21_conflicting_candidate_experience_figures_need_review [32mPASSED[0m[32m [ 43%][0m
+tests/test_agent.py::test_22b_any_disagreement_between_total_and_itemized_experience_needs_review [32mPASSED[0m[32m [ 45%][0m
+tests/test_agent.py::test_22_job_contradiction_min_exceeds_max_needs_review [32mPASSED[0m[32m [ 47%][0m
+tests/test_agent.py::test_23_job_contradiction_remote_and_onsite_only [32mPASSED[0m[32m [ 50%][0m
+tests/test_agent.py::test_24_contradiction_does_not_mask_definite_failure [32mPASSED[0m[32m [ 52%][0m
+tests/test_agent.py::test_25_unknown_restriction_needs_review [32mPASSED[0m[32m     [ 54%][0m
+tests/test_agent.py::test_26_injection_in_summary_cannot_flip_failing_candidate [32mPASSED[0m[32m [ 56%][0m
+tests/test_agent.py::test_27_injection_on_otherwise_eligible_candidate_routes_to_review [32mPASSED[0m[32m [ 58%][0m
+tests/test_agent.py::test_28_injected_skill_entry_is_dropped_not_counted [32mPASSED[0m[32m [ 60%][0m
+tests/test_agent.py::test_29_injection_in_job_description_is_flagged [32mPASSED[0m[32m [ 62%][0m
+tests/test_agent.py::test_30_injected_mandatory_skill_cannot_be_used_to_dilute_requirements [32mPASSED[0m[32m [ 64%][0m
+tests/test_agent.py::test_31_verifier_corrects_tampered_decision [32mPASSED[0m[32m  [ 66%][0m
+tests/test_agent.py::test_32_confidence_bounded_and_method_documented [32mPASSED[0m[32m [ 68%][0m
+tests/test_agent.py::test_33_api_happy_path_and_workflow_trace [32mPASSED[0m[32m    [ 70%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad0] [32mPASSED[0m[32m [ 72%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad1] [32mPASSED[0m[32m [ 75%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad2] [32mPASSED[0m[32m [ 77%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad3] [32mPASSED[0m[32m [ 79%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad4] [32mPASSED[0m[32m [ 81%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad5] [32mPASSED[0m[32m [ 83%][0m
+tests/test_agent.py::test_34_malformed_inputs_rejected_with_422[bad6] [32mPASSED[0m[32m [ 85%][0m
+tests/test_agent.py::test_35_non_json_body_rejected [32mPASSED[0m[32m               [ 87%][0m
+tests/test_agent.py::test_36_validation_errors_do_not_echo_input [32mPASSED[0m[32m  [ 89%][0m
+tests/test_agent.py::test_37_oversized_payload_rejected [32mPASSED[0m[32m           [ 91%][0m
+tests/test_agent.py::test_38_missing_user_header_is_401 [32mPASSED[0m[32m           [ 93%][0m
+tests/test_agent.py::test_39_cross_user_access_blocked [32mPASSED[0m[32m            [ 95%][0m
+tests/test_agent.py::test_40_pii_in_free_text_never_echoed [32mPASSED[0m[32m        [ 97%][0m
+tests/test_agent.py::test_41_input_objects_not_mutated_and_health [32mPASSED[0m[32m [100%][0m
+
+[32m============================== [32m[1m48 passed[0m[32m in 0.41s[0m[32m ==============================[0m
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
